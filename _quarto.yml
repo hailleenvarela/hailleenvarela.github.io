@@ -29,7 +29,7 @@ website:
         href: https://github.com/hailleenvarela
         aria-label: GitHub
       - icon: linkedin
-        href: https://www.linkedin.com/in/hailleen-gisellvarela-gonzález
+        href: https://www.linkedin.com/in/hailleen-gisell-varela-gonz%C3%A1lez/
         aria-label: LinkedIn
       - icon: envelope
         href: mailto:hailleenvarela@gmail.com
@@ -40,9 +40,10 @@ website:
 
 format:
   html:
+    # O primeiro tema listado é o que abre por padrão; o botão no menu troca para o outro.
     theme:
-      - darkly
-      - styles.scss
+      light: [cosmo, claro.scss, regras.scss]
+      dark: [darkly, escuro.scss, regras.scss]
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

@@ -19,7 +19,7 @@ page-layout: full
       <div class="botoes">
         <a class="botao botao-principal" href="projetos.html">Ver projetos</a>
         <a class="botao" href="arquivos/curriculo_HailleenVarela_pt.pdf">Baixar currículo (PDF)</a>
-        <a class="botao" href="https://www.linkedin.com/in/hailleen-gisellvarela-gonzález">LinkedIn</a>
+        <a class="botao" href="https://www.linkedin.com/in/hailleen-gisell-varela-gonz%C3%A1lez/">LinkedIn</a>
       </div>
     </div>
   </div>
@@ -45,7 +45,7 @@ page-layout: full
 ::: {.cartao}
 ### Análise e engenharia de dados
 Python, SQL e PySpark no Databricks e no BigQuery: tratamento de grandes volumes de dados,
-transformação, modelagem e automação de processos, inclusive extração de dados de PDFs e APIs.
+transformação, modelagem e automação de processos, de PDFs e APIs a dados climáticos e geoespaciais.
 :::
 :::
 
@@ -99,4 +99,4 @@ outras técnicas quase não alcançam, e ali multiplica por cerca de 5 os gigant
 
 Estou aberta a oportunidades em análise e ciência de dados. Escreva para
 [hailleenvarela@gmail.com](mailto:hailleenvarela@gmail.com) ou me encontre no
-[LinkedIn](https://www.linkedin.com/in/hailleen-gisellvarela-gonzález). Moro em Brasília (DF).
+[LinkedIn](https://www.linkedin.com/in/hailleen-gisell-varela-gonz%C3%A1lez/). Moro em Brasília (DF).

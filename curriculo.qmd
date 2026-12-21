@@ -6,7 +6,7 @@ subtitle: "Analista e cientista de dados · Doutora em Física (Astrofísica)"
 ```{=html}
 <div class="botoes" style="margin-bottom:1.5rem">
   <a class="botao botao-principal" href="arquivos/curriculo_HailleenVarela_pt.pdf">Baixar currículo (PDF)</a>
-  <a class="botao" href="https://www.linkedin.com/in/hailleen-gisellvarela-gonzález">LinkedIn</a>
+  <a class="botao" href="https://www.linkedin.com/in/hailleen-gisell-varela-gonz%C3%A1lez/">LinkedIn</a>
 </div>
 ```
 
@@ -19,6 +19,17 @@ sempre buscando transformar dados em informações claras e decisões melhores.
 
 ```{=html}
 <div class="linha-tempo">
+
+  <div class="item-tempo">
+    <h3>Analista de Dados · prestadora de serviço (PJ)</h3>
+    <div class="onde">InfoAmazonia · Monitor El Niño Amazônia</div>
+    <div class="quando">out 2026 – atual</div>
+    <p>Apoio à analista de dados principal no monitor climático que abastece reportagens sobre o
+    impacto do El Niño na Amazônia. Processamento de dados de reanálise e previsão do Copernicus/ECMWF
+    (ERA5, ERA5-Land): climatologia 1991–2020, anomalias de temperatura e chuva, camadas raster no
+    dashboard e pipelines de atualização automática com GitHub Actions.</p>
+    <ul class="etiquetas"><li>Python</li><li>R/Shiny</li><li>ERA5/Copernicus</li><li>Dados geoespaciais</li><li>GitHub Actions</li></ul>
+  </div>
 
   <div class="item-tempo">
     <h3>Analista de Dados</h3>

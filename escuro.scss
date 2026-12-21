@@ -1,0 +1,41 @@
+/*-- scss:defaults --*/
+// Tema escuro: azul clássico escuro #0A1828, turquesa #178582 e dourado #BFA181.
+// Dourado nos textos de destaque (links, números); turquesa nos botões e marcadores. Para mudar as cores, mude só estas variáveis.
+$fundo: #0A1828;
+$superficie: #10243A;
+$borda: #1F3B57;
+$texto: #EAEFF4;
+$texto-corpo: #C9D3DD;
+$texto-secundario: #9BADBF;
+$destaque-texto: #BFA181;
+$destaque-fundo: #178582;
+$texto-no-destaque: #FFFFFF;
+$marcador: #178582;
+
+$body-bg: $fundo;
+$body-color: $texto;
+$link-color: $destaque-texto;
+$navbar-bg: $fundo;
+$navbar-fg: $texto-secundario;
+$navbar-hl: $texto;
+$footer-bg: $fundo;
+$footer-fg: $texto-secundario;
+$card-bg: $superficie;
+$border-color: $borda;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Space Grotesk", "Inter", sans-serif;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+:root {
+  --fundo: #{$fundo};
+  --superficie: #{$superficie};
+  --borda: #{$borda};
+  --texto: #{$texto};
+  --texto-corpo: #{$texto-corpo};
+  --texto-secundario: #{$texto-secundario};
+  --destaque-texto: #{$destaque-texto};
+  --destaque-fundo: #{$destaque-fundo};
+  --texto-no-destaque: #{$texto-no-destaque};
+  --marcador: #{$marcador};
+}

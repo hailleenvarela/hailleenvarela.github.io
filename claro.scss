@@ -1,0 +1,40 @@
+/*-- scss:defaults --*/
+// Tema claro: azul-acinzentado #96C2DB, #E5EDF1 e branco. #96C2DB é claro demais para texto sobre branco, por isso links e títulos destacados usam um tom mais escuro do mesmo azul (#2E6E91). Para mudar as cores, mude só estas variáveis.
+$fundo: #FFFFFF;
+$superficie: #E5EDF1;
+$borda: #C9DCE7;
+$texto: #16252F;
+$texto-corpo: #2E3F4A;
+$texto-secundario: #56707F;
+$destaque-texto: #2E6E91;
+$destaque-fundo: #96C2DB;
+$texto-no-destaque: #0F2A3A;
+$marcador: #96C2DB;
+
+$body-bg: $fundo;
+$body-color: $texto;
+$link-color: $destaque-texto;
+$navbar-bg: $fundo;
+$navbar-fg: $texto-secundario;
+$navbar-hl: $texto;
+$footer-bg: $fundo;
+$footer-fg: $texto-secundario;
+$card-bg: $superficie;
+$border-color: $borda;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Space Grotesk", "Inter", sans-serif;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+:root {
+  --fundo: #{$fundo};
+  --superficie: #{$superficie};
+  --borda: #{$borda};
+  --texto: #{$texto};
+  --texto-corpo: #{$texto-corpo};
+  --texto-secundario: #{$texto-secundario};
+  --destaque-texto: #{$destaque-texto};
+  --destaque-fundo: #{$destaque-fundo};
+  --texto-no-destaque: #{$texto-no-destaque};
+  --marcador: #{$marcador};
+}
