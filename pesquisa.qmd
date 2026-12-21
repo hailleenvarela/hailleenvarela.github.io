@@ -1,0 +1,46 @@
+---
+title: "Pesquisa"
+subtitle: "Astrofísica, estrelas de nêutrons e divulgação científica"
+---
+
+Antes de trabalhar com dados em empresas, passei mais de dez anos em pesquisa em física, da
+coroa solar, na Venezuela, às estrelas de nêutrons, no Brasil, com estágios no México.
+
+## Doutorado
+
+:::: {.cartao}
+### Estrelas de Nêutrons na Gravidade Teleparalela
+Universidade de Brasília (UnB), 2022 · Doutorado em Física
+
+Estudei estrelas de nêutrons na gravidade teleparalela, uma teoria alternativa da gravidade,
+com modelagem teórica e ferramentas computacionais desenvolvidas em Python. Atuei em todas as
+etapas da pesquisa: revisão e análise de dados, tabelas e gráficos e simulações computacionais.
+::::
+
+## Trajetória na pesquisa
+
+| Período | Instituição | Tema |
+|---|---|---|
+| 2016 – 2022 | Universidade de Brasília | Doutorado: estrelas de nêutrons na gravidade teleparalela |
+| 2017 – 2019 | Instituto de Ciências Físicas, UNAM (México) | Estágios de pesquisa: modelos computacionais de fenômenos astrofísicos |
+| 2014 – 2016 | Universidade de Brasília | Mestrado: estrelas de nêutrons |
+| 2012 – 2013 | Instituto Venezolano de Investigaciones Científicas | Estágio: modelos computacionais da coroa solar |
+| 2005 – 2012 | Universidad de Los Andes (Venezuela) | Bacharelado: estruturas da coroa solar |
+
+<!-- PUBLICAÇÕES: preencher com o Currículo Lattes.
+## Publicações
+
+- Autor(es) (ano). Título. Revista, volume, página. [DOI](https://doi.org/...)
+
+E acrescentar o link do Lattes nos botões abaixo.
+-->
+
+## Divulgação científica
+
+:::: {.cartao}
+### La BioZona · colunista e criadora de conteúdo
+Desde outubro de 2020 · trabalho voluntário
+
+Escrevo sobre física, astrofísica e astronomia para o público geral e participo do podcast da
+La BioZona.
+::::

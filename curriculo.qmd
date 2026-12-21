@@ -1,0 +1,159 @@
+---
+title: "Currículo"
+subtitle: "Analista e cientista de dados · Doutora em Física (Astrofísica)"
+---
+
+```{=html}
+<div class="botoes" style="margin-bottom:1.5rem">
+  <a class="botao botao-principal" href="arquivos/curriculo_HailleenVarela_pt.pdf">Baixar currículo (PDF)</a>
+  <a class="botao" href="https://www.linkedin.com/in/hailleen-gisellvarela-gonzález">LinkedIn</a>
+</div>
+```
+
+Sou doutora em Física com ênfase em Astrofísica. Na pesquisa, trabalhei com grandes volumes de
+dados, modelagem e simulações computacionais. Migrei para a área de dados, onde atuo do
+tratamento e da transformação à análise exploratória, a painéis e à automação de processos,
+sempre buscando transformar dados em informações claras e decisões melhores.
+
+## Experiência
+
+```{=html}
+<div class="linha-tempo">
+
+  <div class="item-tempo">
+    <h3>Analista de Dados</h3>
+    <div class="onde">Stefanini North America and APAC</div>
+    <div class="quando">jul 2025 – mar 2026 · Brasil</div>
+    <p>Notebooks no Databricks para análise exploratória, tratamento de grandes volumes de dados e
+    geração de insights. Criação, otimização e manutenção de dashboards em Power BI, com atualização
+    automatizada. Transformação e modelagem de dados integrando fontes distintas.</p>
+    <ul class="etiquetas"><li>Databricks</li><li>PySpark</li><li>SQL</li><li>Power BI</li></ul>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Analista de Dados</h3>
+    <div class="onde">Tax All By Grupo 3 S/A</div>
+    <div class="quando">jul 2024 – jun 2025 · Brasília, DF</div>
+    <p>Automação de processos manuais com Python. Aplicação com pdfplumber para extrair dados não
+    estruturados de PDFs e transformá-los em bases para auditorias. Integração com APIs RESTful e
+    participação no backend de um sistema interno de automações. Entregas: base estruturada de leads
+    para o time comercial e RPA para a rotina de baixa e controle documental.</p>
+    <ul class="etiquetas"><li>Python</li><li>pdfplumber</li><li>APIs REST</li><li>RPA</li><li>SQL</li></ul>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Analista de Inteligência de Mercado</h3>
+    <div class="onde">Neocom Inteligência de Mercado</div>
+    <div class="quando">abr 2023 – abr 2024 · Brasília, DF</div>
+    <p>Coleta e análise de dados do mercado automotivo com Excel e SQL. Relatórios e dashboards em
+    Power BI, treinamento de clientes no Brasil e na América Latina, monitoramento de indicadores de
+    uso e testes do produto.</p>
+    <ul class="etiquetas"><li>SQL</li><li>Excel</li><li>Power BI</li></ul>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Analista de Dados</h3>
+    <div class="onde">eduK</div>
+    <div class="quando">jul 2022 – jan 2023</div>
+    <p>Análise de dados de Marketing. Dashboards em Metabase e Looker Studio, dados do Google
+    Analytics 4, rotinas SQL no BigQuery e gerenciamento de tags no Google Tag Manager.</p>
+    <ul class="etiquetas"><li>BigQuery</li><li>SQL</li><li>GA4</li><li>Looker Studio</li><li>Metabase</li></ul>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Estagiária de Pesquisa</h3>
+    <div class="onde">Instituto de Ciências Físicas, UNAM</div>
+    <div class="quando">fev 2017, ago 2018 e out 2018 – ago 2019 · Cuernavaca, México</div>
+    <p>Modelos teóricos e ferramentas computacionais em Python para o estudo de fenômenos
+    astrofísicos; análise de dados, tabelas e gráficos.</p>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Professora Particular</h3>
+    <div class="onde">Física, Matemática e Espanhol</div>
+    <div class="quando">jun 2015 – mai 2022 · Brasil e Venezuela</div>
+    <p>Ensino personalizado e preparação de materiais didáticos e planos de estudo.</p>
+  </div>
+
+  <div class="item-tempo">
+    <h3>Estagiária de Laboratório Computacional</h3>
+    <div class="onde">Instituto Venezolano de Investigaciones Científicas (IVIC)</div>
+    <div class="quando">mar 2012 – dez 2013 · Venezuela</div>
+    <p>Modelos teóricos e ferramentas computacionais para o estudo da coroa solar.</p>
+  </div>
+
+</div>
+```
+
+## Formação
+
+```{=html}
+<div class="linha-tempo">
+  <div class="item-tempo">
+    <h3>Doutorado em Física</h3>
+    <div class="onde">Universidade de Brasília (UnB)</div>
+    <div class="quando">2016 – 2022</div>
+    <p>Estrelas de nêutrons: modelagem teórica e ferramentas computacionais em Python, em todas as
+    etapas da pesquisa, da revisão e análise de dados às simulações.</p>
+  </div>
+  <div class="item-tempo">
+    <h3>Mestrado em Física</h3>
+    <div class="onde">Universidade de Brasília (UnB)</div>
+    <div class="quando">2014 – 2016</div>
+    <p>Estrelas de nêutrons, com modelagem teórica e ferramentas computacionais em Python.</p>
+  </div>
+  <div class="item-tempo">
+    <h3>Bacharelado em Física</h3>
+    <div class="onde">Universidad de Los Andes, Venezuela</div>
+    <div class="quando">2005 – 2012</div>
+    <p>Modelos computacionais para o estudo das estruturas da coroa solar.</p>
+  </div>
+</div>
+```
+
+## Habilidades
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.cartao}
+### Dados e programação
+```{=html}
+<ul class="etiquetas"><li>Python</li><li>SQL</li><li>PySpark</li><li>Databricks</li><li>BigQuery</li><li>pandas</li><li>scikit-learn</li><li>APIs REST</li><li>Git e GitHub</li></ul>
+```
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.cartao}
+### Visualização e produto
+```{=html}
+<ul class="etiquetas"><li>Power BI</li><li>Looker Studio</li><li>Metabase</li><li>Plotly</li><li>Shiny</li><li>Sigma</li><li>Amplitude</li><li>Google Analytics 4</li><li>Excel</li></ul>
+```
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.cartao}
+### Estatística e modelagem
+Estatística descritiva e inferencial, probabilidade, Monte Carlo, modelos de mistura gaussiana,
+fundamentos de aprendizado de máquina e simulações computacionais.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.cartao}
+### Idiomas
+Espanhol (nativo) · Português (fluente) · Inglês (profissional)
+:::
+:::
+
+::::
+
+## Certificações
+
+- Fundamentos: dados, dados, em todos os lugares
+- Modelos Supervisionados para Texto (PLN aplicado)
+- Fotografia Computacional e Análise de Qualidade de Imagem
+- Fundamentos de Visão Computacional: conceitos e implementações com Python
+- Data Science: KDD Process

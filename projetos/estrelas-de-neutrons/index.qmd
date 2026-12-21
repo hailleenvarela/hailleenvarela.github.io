@@ -1,0 +1,12 @@
+---
+title: "Estrelas de nêutrons"
+description: "Em preparação: análise de dados públicos de estrelas de nêutrons, na linha da minha tese de doutorado."
+date: 2026-12-20
+draft: true
+categories: [Python, Astrofísica]
+---
+
+<!-- Página escondida (draft: true). Quando o projeto estiver pronto, troque para draft: false,
+     adicione image: capa.png e escreva o conteúdo no mesmo formato da página de exoplanetas. -->
+
+Em preparação.

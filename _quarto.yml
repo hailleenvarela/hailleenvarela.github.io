@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projetos/**/*.qmd"
+
+lang: pt
+
+website:
+  title: "Hailleen Varela"
+  description: "Cientista de dados e doutora em Física (Astrofísica). Projetos de análise de dados, ciência de dados e astrofísica."
+  site-url: "https://hailleenvarela.github.io"
+  favicon: imagens/favicon.svg
+  page-navigation: true
+  open-graph: true
+  navbar:
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Projetos"
+        href: projetos.qmd
+      - text: "Currículo"
+        href: curriculo.qmd
+      - text: "Pesquisa"
+        href: pesquisa.qmd
+    right:
+      - icon: github
+        href: https://github.com/hailleenvarela
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/hailleen-gisellvarela-gonzález
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:hailleenvarela@gmail.com
+        aria-label: E-mail
+  page-footer:
+    left: "© 2026 Hailleen Varela"
+    right: "Feito com [Quarto](https://quarto.org) · Imagens: ESA/NASA, com crédito em cada uma"
+
+format:
+  html:
+    theme:
+      - darkly
+      - styles.scss
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: false

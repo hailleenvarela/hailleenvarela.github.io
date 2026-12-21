@@ -1,0 +1,102 @@
+---
+pagetitle: "Hailleen Varela · Dados e Astrofísica"
+page-layout: full
+---
+
+```{=html}
+<div class="capa">
+  <img class="capa-img" src="imagens/capa.jpg" alt="" onerror="this.remove(); document.getElementById('credito-capa').remove();">
+  <div class="capa-conteudo">
+    <img class="capa-foto" src="imagens/foto.jpg" alt="Foto de Hailleen Varela" onerror="this.remove()">
+    <div>
+      <p class="nome" role="heading" aria-level="1">Hailleen Varela, PhD</p>
+      <div class="cargo">Analista e cientista de dados · Doutora em Física (Astrofísica)</div>
+      <p class="resumo">
+        Transformo dados em respostas: da coleta e limpeza à análise, à modelagem e a painéis que
+        apoiam decisões. Trago da pesquisa em astrofísica o hábito de formular hipóteses, medir
+        incertezas e checar cada resultado antes de confiar nele.
+      </p>
+      <div class="botoes">
+        <a class="botao botao-principal" href="projetos.html">Ver projetos</a>
+        <a class="botao" href="arquivos/curriculo_HailleenVarela_pt.pdf">Baixar currículo (PDF)</a>
+        <a class="botao" href="https://www.linkedin.com/in/hailleen-gisellvarela-gonzález">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <span class="credito" id="credito-capa">Imagem: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO</span>
+</div>
+```
+
+## Em números
+
+```{=html}
+<div class="numeros">
+  <div class="cartao"><div class="numero">4 anos</div><div class="rotulo">como analista de dados em empresas</div></div>
+  <div class="cartao"><div class="numero">PhD</div><div class="rotulo">em Física pela Universidade de Brasília</div></div>
+  <div class="cartao"><div class="numero">3</div><div class="rotulo">idiomas: espanhol, português e inglês</div></div>
+</div>
+```
+
+## O que eu faço
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.cartao}
+### Análise e engenharia de dados
+Python, SQL e PySpark no Databricks e no BigQuery: tratamento de grandes volumes de dados,
+transformação, modelagem e automação de processos, inclusive extração de dados de PDFs e APIs.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.cartao}
+### Painéis e comunicação
+Dashboards em Power BI, Looker Studio e Metabase que as áreas de negócio usam no dia a dia,
+e apresentações que traduzem a análise em decisão.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.cartao}
+### Ciência de dados e física
+Estatística, Monte Carlo, modelos de mistura e aprendizado de máquina, com a mesma exigência
+de uma pesquisa: incerteza medida, viés de seleção considerado e resultado validado.
+:::
+:::
+
+::::
+
+## Projeto em destaque
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](projetos/exoplanetas-gaia/capa.png){fig-alt="Mapa de sensibilidade do app de exoplanetas" .rounded}
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Exoplanetas do Gaia DR4
+
+Análise dos 9.595 candidatos a exoplaneta publicados pela ESA em dezembro de 2026, comparados
+aos planetas confirmados da NASA. Com incertezas por Monte Carlo e correção do viés de seleção,
+o resultado é claro: o Gaia não achou um tipo novo de planeta, mas enxerga uma região que as
+outras técnicas quase não alcançam, e ali multiplica por cerca de 5 os gigantes frios conhecidos.
+
+```{=html}
+<ul class="etiquetas"><li>Python</li><li>ADQL/SQL</li><li>scikit-learn</li><li>Monte Carlo</li><li>Shiny</li><li>Plotly</li></ul>
+<div class="botoes">
+  <a class="botao botao-principal" href="https://hailleenvarela-exoplanetas-gaia.share.connect.posit.cloud/">Abrir o app</a>
+  <a class="botao" href="projetos/exoplanetas-gaia/index.html">Sobre o projeto</a>
+  <a class="botao" href="https://github.com/hailleenvarela/exoplanetas-gaia">Código</a>
+</div>
+```
+:::
+
+::::
+
+## Contato
+
+Estou aberta a oportunidades em análise e ciência de dados. Escreva para
+[hailleenvarela@gmail.com](mailto:hailleenvarela@gmail.com) ou me encontre no
+[LinkedIn](https://www.linkedin.com/in/hailleen-gisellvarela-gonzález). Moro em Brasília (DF).

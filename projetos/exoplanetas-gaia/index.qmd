@@ -1,0 +1,63 @@
+---
+title: "Exoplanetas do Gaia DR4"
+subtitle: "O que o Gaia acrescenta ao mapa dos exoplanetas, e quanto disso é real?"
+description: "9.595 candidatos da ESA comparados aos planetas confirmados da NASA, com incertezas por Monte Carlo e correção do viés de seleção. App interativo em Shiny for Python."
+date: 2026-12-19
+image: capa.png
+categories: [Python, ADQL/SQL, scikit-learn, Monte Carlo, Shiny, Astrofísica]
+---
+
+```{=html}
+<div class="botoes" style="margin-bottom:1.5rem">
+  <a class="botao botao-principal" href="https://hailleenvarela-exoplanetas-gaia.share.connect.posit.cloud/">Abrir o app</a>
+  <a class="botao" href="https://github.com/hailleenvarela/exoplanetas-gaia">Código no GitHub</a>
+</div>
+```
+
+![](capa.png){fig-alt="Mapa de sensibilidade do app de exoplanetas" .rounded}
+
+## Resumo
+
+Em dezembro de 2026, a ESA publicou o quarto catálogo da missão Gaia (DR4), com 9.595 candidatos
+a exoplaneta. Este projeto baixa esses dados direto do arquivo da ESA, cruza com os planetas
+confirmados do NASA Exoplanet Archive e pergunta o que o Gaia realmente acrescenta.
+
+**Resultado principal:** o Gaia não descobriu um tipo novo de planeta. Ele enxerga uma região do
+diagrama massa × período que as outras técnicas quase não alcançam, os gigantes de período
+longo, e ali multiplica por cerca de 5 os gigantes frios conhecidos.
+
+```{=html}
+<div class="numeros">
+  <div class="cartao"><div class="numero">9.595</div><div class="rotulo">candidatos analisados</div></div>
+  <div class="cartao"><div class="numero">760/760</div><div class="rotulo">cruzamentos Gaia–NASA confirmados por dois caminhos</div></div>
+  <div class="cartao"><div class="numero">0,89 → 0,18</div><div class="rotulo">diferença entre as populações depois de corrigir o viés de seleção</div></div>
+  <div class="cartao"><div class="numero">30</div><div class="rotulo">testes automáticos das fórmulas físicas</div></div>
+</div>
+```
+
+## Como foi feito
+
+1. **Coleta:** consultas ADQL ao ESA Gaia Archive (DR4 e DR3) e ao NASA Exoplanet Archive.
+2. **Limpeza e física:** distância, magnitude absoluta, raio do planeta, terceira lei de Kepler,
+   insolação e zona habitável, com as fórmulas reunidas num módulo testado.
+3. **Validação:** 59 planetas conhecidos foram reencontrados pelo Gaia, com o período a ~2% do
+   valor da NASA.
+4. **Populações:** modelo de mistura gaussiana (7 populações, escolhidas pelo critério BIC) sobre os
+   planetas confirmados, com os candidatos projetados nele.
+5. **Incertezas:** Monte Carlo com 1.000 sorteios por candidato e um teste das próprias barras de
+   erro do Gaia, que se mostraram subestimadas por um fator ~1,4.
+6. **Viés de seleção:** o limite de detecção do Gaia, medido nos dados e validado com planetas
+   conhecidos, aplicado aos planetas da NASA para uma comparação justa.
+7. **App:** Shiny for Python publicado no Posit Connect Cloud, com consulta ao vivo ao arquivo do Gaia.
+
+## O que o app mostra
+
+- Onde os candidatos caem no diagrama massa × período, sobre os planetas confirmados.
+- O que o Gaia consegue ver: a massa mínima detectável conforme a distância da estrela.
+- Diagramas HR das estrelas hospedeiras, zona habitável e mapa do céu.
+- A ficha de cada candidato, com a probabilidade de ser planeta e de estar na zona habitável.
+
+## Ferramentas
+
+Python (pandas, NumPy, scikit-learn, Plotly), ADQL, Jupyter, pytest, Shiny for Python, GitHub e
+Posit Connect Cloud.

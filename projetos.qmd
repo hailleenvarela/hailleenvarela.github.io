@@ -1,0 +1,13 @@
+---
+title: "Projetos"
+subtitle: "Análises completas, do dado bruto ao resultado publicado, com código aberto."
+listing:
+  contents: projetos
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  categories: false
+  fields: [image, title, description, categories]
+  image-height: 220px
+  date-format: "MMM YYYY"
+---
