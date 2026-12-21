@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "projetos/exoplanetas-gaia/index.html",
+    "href": "projetos/exoplanetas-gaia/index.html",
+    "title": "Exoplanetas do Gaia DR4",
+    "section": "",
+    "text": "Abrir o app\n  Código no GitHub"
+  },
+  {
+    "objectID": "projetos/exoplanetas-gaia/index.html#resumo",
+    "href": "projetos/exoplanetas-gaia/index.html#resumo",
+    "title": "Exoplanetas do Gaia DR4",
+    "section": "Resumo",
+    "text": "Resumo\nEm dezembro de 2026, a ESA publicou o quarto catálogo da missão Gaia (DR4), com 9.595 candidatos a exoplaneta. Este projeto baixa esses dados direto do arquivo da ESA, cruza com os planetas confirmados do NASA Exoplanet Archive e pergunta o que o Gaia realmente acrescenta.\nResultado principal: o Gaia não descobriu um tipo novo de planeta. Ele enxerga uma região do diagrama massa × período que as outras técnicas quase não alcançam, os gigantes de período longo, e ali multiplica por cerca de 5 os gigantes frios conhecidos.\n\n  9.595candidatos analisados\n  760/760cruzamentos Gaia–NASA confirmados por dois caminhos\n  0,89 → 0,18diferença entre as populações depois de corrigir o viés de seleção\n  30testes automáticos das fórmulas físicas"
+  },
+  {
+    "objectID": "projetos/exoplanetas-gaia/index.html#como-foi-feito",
+    "href": "projetos/exoplanetas-gaia/index.html#como-foi-feito",
+    "title": "Exoplanetas do Gaia DR4",
+    "section": "Como foi feito",
+    "text": "Como foi feito\n\nColeta: consultas ADQL ao ESA Gaia Archive (DR4 e DR3) e ao NASA Exoplanet Archive.\nLimpeza e física: distância, magnitude absoluta, raio do planeta, terceira lei de Kepler, insolação e zona habitável, com as fórmulas reunidas num módulo testado.\nValidação: 59 planetas conhecidos foram reencontrados pelo Gaia, com o período a ~2% do valor da NASA.\nPopulações: modelo de mistura gaussiana (7 populações, escolhidas pelo critério BIC) sobre os planetas confirmados, com os candidatos projetados nele.\nIncertezas: Monte Carlo com 1.000 sorteios por candidato e um teste das próprias barras de erro do Gaia, que se mostraram subestimadas por um fator ~1,4.\nViés de seleção: o limite de detecção do Gaia, medido nos dados e validado com planetas conhecidos, aplicado aos planetas da NASA para uma comparação justa.\nApp: Shiny for Python publicado no Posit Connect Cloud, com consulta ao vivo ao arquivo do Gaia."
+  },
+  {
+    "objectID": "projetos/exoplanetas-gaia/index.html#o-que-o-app-mostra",
+    "href": "projetos/exoplanetas-gaia/index.html#o-que-o-app-mostra",
+    "title": "Exoplanetas do Gaia DR4",
+    "section": "O que o app mostra",
+    "text": "O que o app mostra\n\nOnde os candidatos caem no diagrama massa × período, sobre os planetas confirmados.\nO que o Gaia consegue ver: a massa mínima detectável conforme a distância da estrela.\nDiagramas HR das estrelas hospedeiras, zona habitável e mapa do céu.\nA ficha de cada candidato, com a probabilidade de ser planeta e de estar na zona habitável."
+  },
+  {
+    "objectID": "projetos/exoplanetas-gaia/index.html#ferramentas",
+    "href": "projetos/exoplanetas-gaia/index.html#ferramentas",
+    "title": "Exoplanetas do Gaia DR4",
+    "section": "Ferramentas",
+    "text": "Ferramentas\nPython (pandas, NumPy, scikit-learn, Plotly), ADQL, Jupyter, pytest, Shiny for Python, GitHub e Posit Connect Cloud."
+  },
+  {
+    "objectID": "projetos.html",
+    "href": "projetos.html",
+    "title": "Projetos",
+    "section": "",
+    "text": "Exoplanetas do Gaia DR4\n\n\n\nPython\n\nADQL/SQL\n\nscikit-learn\n\nMonte Carlo\n\nShiny\n\nAstrofísica\n\n\n\n9.595 candidatos da ESA comparados aos planetas confirmados da NASA, com incertezas por Monte Carlo e correção do viés de seleção. App interativo em Shiny for Python.\n\n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hailleen Varela",
+    "section": "",
+    "text": "Hailleen Varela, PhD\n      Analista e cientista de dados · Doutora em Física (Astrofísica)\n      \n        Transformo dados em respostas: da coleta e limpeza à análise, à modelagem e a painéis que\n        apoiam decisões. Trago da pesquisa em astrofísica o hábito de formular hipóteses, medir\n        incertezas e checar cada resultado antes de confiar nele.\n      \n      \n        Ver projetos\n        Baixar currículo (PDF)\n        LinkedIn\n      \n    \n  \n  Imagem: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO"
+  },
+  {
+    "objectID": "index.html#em-números",
+    "href": "index.html#em-números",
+    "title": "Hailleen Varela",
+    "section": "Em números",
+    "text": "Em números\n\n  4 anoscomo analista de dados em empresas\n  PhDem Física pela Universidade de Brasília\n  3idiomas: espanhol, português e inglês"
+  },
+  {
+    "objectID": "index.html#o-que-eu-faço",
+    "href": "index.html#o-que-eu-faço",
+    "title": "Hailleen Varela",
+    "section": "O que eu faço",
+    "text": "O que eu faço\n\n\n\nAnálise e engenharia de dados\nPython, SQL e PySpark no Databricks e no BigQuery: tratamento de grandes volumes de dados, transformação, modelagem e automação de processos, inclusive extração de dados de PDFs e APIs.\n\n\n\n\nPainéis e comunicação\nDashboards em Power BI, Looker Studio e Metabase que as áreas de negócio usam no dia a dia, e apresentações que traduzem a análise em decisão.\n\n\n\n\nCiência de dados e física\nEstatística, Monte Carlo, modelos de mistura e aprendizado de máquina, com a mesma exigência de uma pesquisa: incerteza medida, viés de seleção considerado e resultado validado."
+  },
+  {
+    "objectID": "index.html#projeto-em-destaque",
+    "href": "index.html#projeto-em-destaque",
+    "title": "Hailleen Varela",
+    "section": "Projeto em destaque",
+    "text": "Projeto em destaque\n\n\n\n\n\nExoplanetas do Gaia DR4\nAnálise dos 9.595 candidatos a exoplaneta publicados pela ESA em dezembro de 2026, comparados aos planetas confirmados da NASA. Com incertezas por Monte Carlo e correção do viés de seleção, o resultado é claro: o Gaia não achou um tipo novo de planeta, mas enxerga uma região que as outras técnicas quase não alcançam, e ali multiplica por cerca de 5 os gigantes frios conhecidos.\nPythonADQL/SQLscikit-learnMonte CarloShinyPlotly\n\n  Abrir o app\n  Sobre o projeto\n  Código"
+  },
+  {
+    "objectID": "index.html#contato",
+    "href": "index.html#contato",
+    "title": "Hailleen Varela",
+    "section": "Contato",
+    "text": "Contato\nEstou aberta a oportunidades em análise e ciência de dados. Escreva para hailleenvarela@gmail.com ou me encontre no LinkedIn. Moro em Brasília (DF)."
+  },
+  {
+    "objectID": "curriculo.html",
+    "href": "curriculo.html",
+    "title": "Currículo",
+    "section": "",
+    "text": "Baixar currículo (PDF)\n  LinkedIn\nSou doutora em Física com ênfase em Astrofísica. Na pesquisa, trabalhei com grandes volumes de dados, modelagem e simulações computacionais. Migrei para a área de dados, onde atuo do tratamento e da transformação à análise exploratória, a painéis e à automação de processos, sempre buscando transformar dados em informações claras e decisões melhores."
+  },
+  {
+    "objectID": "curriculo.html#experiência",
+    "href": "curriculo.html#experiência",
+    "title": "Currículo",
+    "section": "Experiência",
+    "text": "Experiência\n\n\n  \n    Analista de Dados\n    Stefanini North America and APAC\n    jul 2025 – mar 2026 · Brasil\n    Notebooks no Databricks para análise exploratória, tratamento de grandes volumes de dados e\n    geração de insights. Criação, otimização e manutenção de dashboards em Power BI, com atualização\n    automatizada. Transformação e modelagem de dados integrando fontes distintas.\n    DatabricksPySparkSQLPower BI\n  \n\n  \n    Analista de Dados\n    Tax All By Grupo 3 S/A\n    jul 2024 – jun 2025 · Brasília, DF\n    Automação de processos manuais com Python. Aplicação com pdfplumber para extrair dados não\n    estruturados de PDFs e transformá-los em bases para auditorias. Integração com APIs RESTful e\n    participação no backend de um sistema interno de automações. Entregas: base estruturada de leads\n    para o time comercial e RPA para a rotina de baixa e controle documental.\n    PythonpdfplumberAPIs RESTRPASQL\n  \n\n  \n    Analista de Inteligência de Mercado\n    Neocom Inteligência de Mercado\n    abr 2023 – abr 2024 · Brasília, DF\n    Coleta e análise de dados do mercado automotivo com Excel e SQL. Relatórios e dashboards em\n    Power BI, treinamento de clientes no Brasil e na América Latina, monitoramento de indicadores de\n    uso e testes do produto.\n    SQLExcelPower BI\n  \n\n  \n    Analista de Dados\n    eduK\n    jul 2022 – jan 2023\n    Análise de dados de Marketing. Dashboards em Metabase e Looker Studio, dados do Google\n    Analytics 4, rotinas SQL no BigQuery e gerenciamento de tags no Google Tag Manager.\n    BigQuerySQLGA4Looker StudioMetabase\n  \n\n  \n    Estagiária de Pesquisa\n    Instituto de Ciências Físicas, UNAM\n    fev 2017, ago 2018 e out 2018 – ago 2019 · Cuernavaca, México\n    Modelos teóricos e ferramentas computacionais em Python para o estudo de fenômenos\n    astrofísicos; análise de dados, tabelas e gráficos.\n  \n\n  \n    Professora Particular\n    Física, Matemática e Espanhol\n    jun 2015 – mai 2022 · Brasil e Venezuela\n    Ensino personalizado e preparação de materiais didáticos e planos de estudo.\n  \n\n  \n    Estagiária de Laboratório Computacional\n    Instituto Venezolano de Investigaciones Científicas (IVIC)\n    mar 2012 – dez 2013 · Venezuela\n    Modelos teóricos e ferramentas computacionais para o estudo da coroa solar."
+  },
+  {
+    "objectID": "curriculo.html#formação",
+    "href": "curriculo.html#formação",
+    "title": "Currículo",
+    "section": "Formação",
+    "text": "Formação\n\n  \n    Doutorado em Física\n    Universidade de Brasília (UnB)\n    2016 – 2022\n    Estrelas de nêutrons: modelagem teórica e ferramentas computacionais em Python, em todas as\n    etapas da pesquisa, da revisão e análise de dados às simulações.\n  \n  \n    Mestrado em Física\n    Universidade de Brasília (UnB)\n    2014 – 2016\n    Estrelas de nêutrons, com modelagem teórica e ferramentas computacionais em Python.\n  \n  \n    Bacharelado em Física\n    Universidad de Los Andes, Venezuela\n    2005 – 2012\n    Modelos computacionais para o estudo das estruturas da coroa solar."
+  },
+  {
+    "objectID": "curriculo.html#habilidades",
+    "href": "curriculo.html#habilidades",
+    "title": "Currículo",
+    "section": "Habilidades",
+    "text": "Habilidades\n\n\n\nDados e programação\nPythonSQLPySparkDatabricksBigQuerypandasscikit-learnAPIs RESTGit e GitHub\n\n\n\n\nVisualização e produto\nPower BILooker StudioMetabasePlotlyShinySigmaAmplitudeGoogle Analytics 4Excel\n\n\n\n\nEstatística e modelagem\nEstatística descritiva e inferencial, probabilidade, Monte Carlo, modelos de mistura gaussiana, fundamentos de aprendizado de máquina e simulações computacionais.\n\n\n\n\nIdiomas\nEspanhol (nativo) · Português (fluente) · Inglês (profissional)"
+  },
+  {
+    "objectID": "curriculo.html#certificações",
+    "href": "curriculo.html#certificações",
+    "title": "Currículo",
+    "section": "Certificações",
+    "text": "Certificações\n\nFundamentos: dados, dados, em todos os lugares\nModelos Supervisionados para Texto (PLN aplicado)\nFotografia Computacional e Análise de Qualidade de Imagem\nFundamentos de Visão Computacional: conceitos e implementações com Python\nData Science: KDD Process"
+  },
+  {
+    "objectID": "pesquisa.html",
+    "href": "pesquisa.html",
+    "title": "Pesquisa",
+    "section": "",
+    "text": "Antes de trabalhar com dados em empresas, passei mais de dez anos em pesquisa em física, da coroa solar, na Venezuela, às estrelas de nêutrons, no Brasil, com estágios no México."
+  },
+  {
+    "objectID": "pesquisa.html#doutorado",
+    "href": "pesquisa.html#doutorado",
+    "title": "Pesquisa",
+    "section": "Doutorado",
+    "text": "Doutorado\n\nEstrelas de Nêutrons na Gravidade Teleparalela\nUniversidade de Brasília (UnB), 2022 · Doutorado em Física\nEstudei estrelas de nêutrons na gravidade teleparalela, uma teoria alternativa da gravidade, com modelagem teórica e ferramentas computacionais desenvolvidas em Python. Atuei em todas as etapas da pesquisa: revisão e análise de dados, tabelas e gráficos e simulações computacionais."
+  },
+  {
+    "objectID": "pesquisa.html#trajetória-na-pesquisa",
+    "href": "pesquisa.html#trajetória-na-pesquisa",
+    "title": "Pesquisa",
+    "section": "Trajetória na pesquisa",
+    "text": "Trajetória na pesquisa\n\n\n\n\n\n\n\n\nPeríodo\nInstituição\nTema\n\n\n\n\n2016 – 2022\nUniversidade de Brasília\nDoutorado: estrelas de nêutrons na gravidade teleparalela\n\n\n2017 – 2019\nInstituto de Ciências Físicas, UNAM (México)\nEstágios de pesquisa: modelos computacionais de fenômenos astrofísicos\n\n\n2014 – 2016\nUniversidade de Brasília\nMestrado: estrelas de nêutrons\n\n\n2012 – 2013\nInstituto Venezolano de Investigaciones Científicas\nEstágio: modelos computacionais da coroa solar\n\n\n2005 – 2012\nUniversidad de Los Andes (Venezuela)\nBacharelado: estruturas da coroa solar"
+  },
+  {
+    "objectID": "pesquisa.html#divulgação-científica",
+    "href": "pesquisa.html#divulgação-científica",
+    "title": "Pesquisa",
+    "section": "Divulgação científica",
+    "text": "Divulgação científica\n\nLa BioZona · colunista e criadora de conteúdo\nDesde outubro de 2020 · trabalho voluntário\nEscrevo sobre física, astrofísica e astronomia para o público geral e participo do podcast da La BioZona."
+  }
+]
